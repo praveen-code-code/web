@@ -1,0 +1,81 @@
+.footer { background: #1A1410; color: rgba(255,255,255,0.7); margin-top: 80px; }
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  gap: 48px;
+  padding: 64px 0 48px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 16px;
+}
+.footer-brand p { font-size: 14px; line-height: 1.7; margin-bottom: 24px; }
+
+.social-links { display: flex; gap: 10px; }
+.social-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255,255,255,0.7);
+  transition: var(--transition);
+}
+.social-btn:hover { border-color: var(--gold-light); color: var(--gold-light); background: rgba(196,151,61,0.1); }
+
+.footer-links-col h4, .footer-contact h4 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+}
+.footer-links-col ul { list-style: none; }
+.footer-links-col li { margin-bottom: 10px; }
+.footer-links-col a { font-size: 14px; transition: color 0.2s; }
+.footer-links-col a:hover { color: var(--gold-light); }
+
+.footer-contact p { font-size: 14px; margin-bottom: 16px; line-height: 1.6; }
+.contact-item { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; font-size: 13px; }
+.contact-item strong { display: block; color: white; margin-bottom: 2px; }
+.contact-item span { font-size: 12px; display: block; }
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  font-size: 13px;
+}
+.payment-icons { display: flex; gap: 8px; }
+.payment-badge {
+  padding: 4px 12px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  color: white;
+}
+.footer-legal { display: flex; gap: 12px; }
+.footer-legal a { transition: color 0.2s; }
+.footer-legal a:hover { color: var(--gold-light); }
+
+@media (max-width: 900px) {
+  .footer-top { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .footer-bottom { flex-direction: column; gap: 16px; text-align: center; }
+}
+@media (max-width: 600px) {
+  .footer-top { grid-template-columns: 1fr; }
+}

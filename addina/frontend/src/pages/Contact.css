@@ -1,0 +1,23 @@
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 80px;
+  padding: 64px 0 80px;
+  align-items: start;
+}
+.contact-info { }
+.contact-info h2 { font-size: 2rem; margin: 16px 0 12px; }
+.contact-info > p { color: var(--muted); margin-bottom: 36px; line-height: 1.7; }
+.contact-item { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 28px; }
+.contact-icon { width: 48px; height: 48px; background: var(--gold-pale); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--gold); flex-shrink: 0; }
+.contact-item strong { display: block; margin-bottom: 4px; color: var(--dark); }
+.contact-item p { font-size: 14px; color: var(--muted); white-space: pre-line; line-height: 1.6; }
+
+.contact-form-wrap { background: white; padding: 40px; border-radius: var(--radius-lg); border: 1px solid var(--border); box-shadow: var(--shadow); }
+.contact-form-wrap h2 { margin-bottom: 28px; font-size: 1.8rem; }
+.form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+@media (max-width: 900px) {
+  .contact-layout { grid-template-columns: 1fr; gap: 48px; }
+  .form-row-2 { grid-template-columns: 1fr; }
+}

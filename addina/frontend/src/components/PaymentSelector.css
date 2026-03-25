@@ -1,0 +1,125 @@
+/* ── Section title ──────────────────────────────────────────────────────── */
+.selector-title {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 14px;
+  letter-spacing: 0.2px;
+}
+
+/* ── Grid ───────────────────────────────────────────────────────────────── */
+.methods-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+/* ── Individual tile ─────────────────────────────────────────────────────── */
+.method-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 16px 14px 14px;
+  border: 2px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: white;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.22s ease;
+  overflow: hidden;
+}
+.method-tile:hover {
+  border-color: var(--gold-light);
+  background: var(--gold-pale);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(139,105,20,0.12);
+}
+.method-tile.active {
+  border-color: var(--gold);
+  background: linear-gradient(135deg, #FDF8EC 0%, #FAF3DC 100%);
+  box-shadow: 0 0 0 3px rgba(139,105,20,0.15), 0 6px 20px rgba(139,105,20,0.12);
+}
+
+/* ── Checkmark ───────────────────────────────────────────────────────────── */
+.tile-check {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 20px;
+  height: 20px;
+  background: var(--gold);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: popIn 0.2s ease;
+}
+@keyframes popIn {
+  from { transform: scale(0.4); opacity: 0; }
+  to   { transform: scale(1);   opacity: 1; }
+}
+
+/* ── Badge ───────────────────────────────────────────────────────────────── */
+.tile-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 2px 7px;
+  border-radius: 20px;
+  text-transform: uppercase;
+}
+.tile-badge.fast  { background: #D1FAE5; color: #065F46; }
+.tile-badge.india { background: #FEF3C7; color: #92400E; }
+
+/* ── Icon area ───────────────────────────────────────────────────────────── */
+.tile-icon {
+  margin-top: 18px; /* push below badge */
+  font-size: 28px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+}
+.tile-icon:has(.brand-svg) { margin-top: 14px; }
+.brand-svg { height: 28px; width: auto; }
+
+/* ── Text ────────────────────────────────────────────────────────────────── */
+.tile-info strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 2px;
+  line-height: 1.3;
+}
+.tile-info span {
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+/* ── Mini brand chips ─────────────────────────────────────────────────────── */
+.tile-brands { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 2px; }
+.mini-brand {
+  font-size: 9px;
+  font-weight: 600;
+  padding: 2px 6px;
+  background: rgba(139,105,20,0.08);
+  color: var(--gold);
+  border-radius: 4px;
+  letter-spacing: 0.3px;
+}
+
+/* ── Responsive ──────────────────────────────────────────────────────────── */
+@media (max-width: 600px) {
+  .methods-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 380px) {
+  .methods-grid { grid-template-columns: 1fr; }
+}
